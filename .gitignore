@@ -1,0 +1,14 @@
+node_modules/
+.env
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Bản sao lưu & file tạm của database
+database/*.backup*.json
+database/*.tmp
+database/session.secret
+
+# Ảnh sản phẩm do admin tải lên
+frontend/public/uploads/*
+!frontend/public/uploads/.gitkeep

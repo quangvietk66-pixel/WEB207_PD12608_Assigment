@@ -1,0 +1,3331 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "name": "Quản trị viên",
+      "email": "admin@mail.com",
+      "phone": "0968490740",
+      "address": "Hải Châu, Đà Nẵng",
+      "pass": "e0f5cff7ad94ae31:c5ca9432595d1e1a9db0221b62bc97dec95fcfa29d73cf699505659ffa678b53",
+      "role": "admin",
+      "points": 0,
+      "locked": false,
+      "createdAt": "2026-10-26T02:31:57.022Z",
+      "pointsLog": [],
+      "tokenVersion": 0
+    },
+    {
+      "id": 2,
+      "username": "nhanvien",
+      "name": "Nhân viên bán hàng",
+      "email": "nhanvien@mail.com",
+      "phone": "0991398533",
+      "address": "Hải Châu, Đà Nẵng",
+      "pass": "09fd8e21d35f083d:522b7e2b9aa72d0e9f7cc51b3470d762681db92b03ca018ca19f627f7eeb7af3",
+      "role": "staff",
+      "points": 0,
+      "locked": false,
+      "createdAt": "2026-10-26T02:31:57.064Z",
+      "pointsLog": [],
+      "tokenVersion": 0
+    },
+    {
+      "id": 3,
+      "username": "khachhang",
+      "name": "Khách hàng demo",
+      "email": "khachhang@mail.com",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "pass": "a8472d13be91b9c6:531131d6ff073ba91754c99a2a51f551fb1e4f20996a30383c832b88d395aff5",
+      "role": "user",
+      "points": 671,
+      "locked": false,
+      "createdAt": "2026-10-26T02:31:57.112Z",
+      "pointsLog": [
+        {
+          "at": "2026-10-26T02:31:57.112Z",
+          "delta": 671,
+          "reason": "Điểm tích lũy trước đây",
+          "order": null
+        }
+      ],
+      "tokenVersion": 0
+    },
+    {
+      "id": 4,
+      "username": "linh",
+      "name": "Võ Khánh Linh",
+      "email": "linh@mail.com",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "pass": "67d8b4e4d7abaee2:55524f86257b747a8219f763472de0313a23154678d9d06cdabf7b5d3b2da94c",
+      "role": "user",
+      "points": 828,
+      "locked": false,
+      "createdAt": "2026-10-26T02:31:57.157Z",
+      "pointsLog": [
+        {
+          "at": "2026-10-26T02:31:57.157Z",
+          "delta": 828,
+          "reason": "Điểm tích lũy trước đây",
+          "order": null
+        }
+      ],
+      "tokenVersion": 0
+    },
+    {
+      "id": 5,
+      "username": "khang",
+      "name": "Trần Minh Khang",
+      "email": "khang@mail.com",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "pass": "7871f6989cb12a86:5d5c1b9b4868705070997e701aa990acaf653f2d0b33de96578a30b087f80f83",
+      "role": "user",
+      "points": 489,
+      "locked": false,
+      "createdAt": "2026-10-26T02:31:57.196Z",
+      "pointsLog": [
+        {
+          "at": "2026-10-26T02:31:57.196Z",
+          "delta": 489,
+          "reason": "Điểm tích lũy trước đây",
+          "order": null
+        }
+      ],
+      "tokenVersion": 0
+    },
+    {
+      "id": 6,
+      "username": "ngoc",
+      "name": "Lê Bảo Ngọc",
+      "email": "ngoc@mail.com",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "pass": "aef5eea473fd1caf:61adabb43c538e7ab7f43c99d45d89fe85f30d65849268d12cb2b61f337e4778",
+      "role": "user",
+      "points": 666,
+      "locked": false,
+      "createdAt": "2026-10-26T02:31:57.238Z",
+      "pointsLog": [
+        {
+          "at": "2026-10-26T02:31:57.238Z",
+          "delta": 666,
+          "reason": "Điểm tích lũy trước đây",
+          "order": null
+        }
+      ],
+      "tokenVersion": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "slug": "costume",
+      "name": "Set đồ Cosplay",
+      "icon": "🎭",
+      "description": "Các bộ trang phục hoàn chỉnh",
+      "size_chart": {
+        "headers": [
+          "Size",
+          "Chiều cao (cm)",
+          "Cân nặng (kg)",
+          "Ngực (cm)",
+          "Eo (cm)"
+        ],
+        "rows": [
+          [
+            "S",
+            "150–158",
+            "40–48",
+            "80–85",
+            "62–66"
+          ],
+          [
+            "M",
+            "158–165",
+            "48–55",
+            "85–90",
+            "66–70"
+          ],
+          [
+            "L",
+            "165–172",
+            "55–63",
+            "90–95",
+            "70–76"
+          ],
+          [
+            "XL",
+            "170–178",
+            "63–72",
+            "95–102",
+            "76–84"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "slug": "wig",
+      "name": "Tóc giả riêng",
+      "icon": "💇",
+      "description": "Wig và tóc giả theo nhân vật",
+      "size_chart": {
+        "headers": [
+          "Loại",
+          "Vòng đầu (cm)",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Free size",
+            "54–60",
+            "Có dây điều chỉnh bên trong"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "slug": "accessory",
+      "name": "Phụ kiện Cosplay",
+      "icon": "🎀",
+      "description": "Phụ kiện nhỏ hoàn thiện outfit",
+      "size_chart": {
+        "headers": [],
+        "rows": []
+      }
+    },
+    {
+      "id": 4,
+      "slug": "uniform",
+      "name": "Đồng phục Anime",
+      "icon": "🎒",
+      "description": "Phong cách học đường",
+      "size_chart": {
+        "headers": [
+          "Size",
+          "Chiều cao (cm)",
+          "Cân nặng (kg)",
+          "Ngực (cm)",
+          "Eo (cm)"
+        ],
+        "rows": [
+          [
+            "S",
+            "150–158",
+            "40–48",
+            "80–85",
+            "62–66"
+          ],
+          [
+            "M",
+            "158–165",
+            "48–55",
+            "85–90",
+            "66–70"
+          ],
+          [
+            "L",
+            "165–172",
+            "55–63",
+            "90–95",
+            "70–76"
+          ],
+          [
+            "XL",
+            "170–178",
+            "63–72",
+            "95–102",
+            "76–84"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "slug": "prop",
+      "name": "Đạo cụ riêng",
+      "icon": "⚔️",
+      "description": "Kiếm, trượng, mặt nạ và props",
+      "size_chart": {
+        "headers": [],
+        "rows": []
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Áo choàng pháp sư bóng đêm",
+      "description": "Áo choàng phong cách fantasy với mũ trùm rộng, phù hợp chụp ảnh concept và sự kiện cosplay.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 589000,
+      "old_price": 650000,
+      "badge": "BESTSELLER",
+      "image": "/images/product-01.svg",
+      "sold_count": 13,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-001-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 10
+        },
+        {
+          "sku": "CC-COS-001-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-001-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 15
+        },
+        {
+          "sku": "CC-COS-001-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-COS-001-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-001-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 9
+        },
+        {
+          "sku": "CC-COS-001-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 11
+        },
+        {
+          "sku": "CC-COS-001-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 14
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Bộ đồng phục thợ săn quỷ",
+      "description": "Bộ trang phục cảm hứng anime hành động, gồm áo khoác và quần đồng bộ.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 729000,
+      "old_price": null,
+      "badge": "HOT",
+      "image": "/images/product-02.svg",
+      "sold_count": 26,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-002-S-BAC",
+          "size": "S",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 3
+        },
+        {
+          "sku": "CC-COS-002-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-002-M-BAC",
+          "size": "M",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 8
+        },
+        {
+          "sku": "CC-COS-002-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 11
+        },
+        {
+          "sku": "CC-COS-002-L-BAC",
+          "size": "L",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-002-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 16
+        },
+        {
+          "sku": "CC-COS-002-XL-BAC",
+          "size": "XL",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 4
+        },
+        {
+          "sku": "CC-COS-002-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Trang phục nữ hiệp sĩ ánh trăng",
+      "description": "Thiết kế fantasy với các chi tiết trang trí ánh kim, phù hợp cosplay và sân khấu.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 899000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-03.svg",
+      "sold_count": 39,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-003-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 10
+        },
+        {
+          "sku": "CC-COS-003-S-BAC",
+          "size": "S",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-003-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 15
+        },
+        {
+          "sku": "CC-COS-003-M-BAC",
+          "size": "M",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 4
+        },
+        {
+          "sku": "CC-COS-003-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-003-L-BAC",
+          "size": "L",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 9
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Áo khoác đội trưởng phi hành đoàn",
+      "description": "Áo khoác phong cách sci-fi cho buổi chụp ảnh nhóm hoặc hội chợ.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 649000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-04.svg",
+      "sold_count": 12,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-004-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-COS-004-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-004-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 8
+        },
+        {
+          "sku": "CC-COS-004-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 11
+        },
+        {
+          "sku": "CC-COS-004-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-004-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 16
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category_id": 4,
+      "name": "Bộ thủy thủ học viện anime",
+      "description": "Đồng phục học viện phong cách anime, dễ phối cùng tất cao cổ và phụ kiện.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 459000,
+      "old_price": null,
+      "badge": "POPULAR",
+      "image": "/images/product-05.svg",
+      "sold_count": 25,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-005-S-HONG",
+          "size": "S",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-UNI-005-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-005-M-HONG",
+          "size": "M",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 15
+        },
+        {
+          "sku": "CC-UNI-005-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 4
+        },
+        {
+          "sku": "CC-UNI-005-L-HONG",
+          "size": "L",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 6
+        },
+        {
+          "sku": "CC-UNI-005-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 9
+        },
+        {
+          "sku": "CC-UNI-005-XL-HONG",
+          "size": "XL",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 11
+        },
+        {
+          "sku": "CC-UNI-005-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category_id": 4,
+      "name": "Đồng phục học viện phép thuật",
+      "description": "Áo khoác học viện cùng cà vạt tạo cảm giác cổ điển, bí ẩn.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 529000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-06.svg",
+      "sold_count": 38,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-006-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 3
+        },
+        {
+          "sku": "CC-UNI-006-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 6
+        },
+        {
+          "sku": "CC-UNI-006-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 8
+        },
+        {
+          "sku": "CC-UNI-006-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 11
+        },
+        {
+          "sku": "CC-UNI-006-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-006-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-006-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-006-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category_id": 4,
+      "name": "Bộ đồng phục idol sân khấu",
+      "description": "Outfit idol với điểm nhấn nơ và viền trang trí, phù hợp biểu diễn nhóm.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 579000,
+      "old_price": null,
+      "badge": "NEW",
+      "image": "/images/product-07.svg",
+      "sold_count": 11,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-007-S-HONG",
+          "size": "S",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-UNI-007-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-007-M-HONG",
+          "size": "M",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 15
+        },
+        {
+          "sku": "CC-UNI-007-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-007-L-HONG",
+          "size": "L",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-007-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 9
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category_id": 4,
+      "name": "Đồng phục câu lạc bộ thể thao",
+      "description": "Bộ đồ thể thao phong cách anime, thoải mái cho hoạt động và chụp ảnh.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 399000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-08.svg",
+      "sold_count": 24,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-008-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-UNI-008-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-008-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-008-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 11
+        },
+        {
+          "sku": "CC-UNI-008-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-008-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 16
+        },
+        {
+          "sku": "CC-UNI-008-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 4
+        },
+        {
+          "sku": "CC-UNI-008-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category_id": 2,
+      "name": "Wig bạc dài fantasy 80cm",
+      "description": "Tóc giả sợi tổng hợp màu bạc, có thể tạo kiểu nhẹ bằng dụng cụ phù hợp nhiệt độ thấp.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 329000,
+      "old_price": null,
+      "badge": "BESTSELLER",
+      "image": "/images/product-09.svg",
+      "sold_count": 37,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-009-Freesize-BAC",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 0
+        },
+        {
+          "sku": "CC-WIG-009-Freesize-TIM",
+          "size": "Free size",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category_id": 2,
+      "name": "Wig hồng pastel bob",
+      "description": "Tóc giả bob màu hồng pastel, phù hợp nhân vật dễ thương và phong cách idol.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 269000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-10.svg",
+      "sold_count": 10,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-010-Freesize-HONG",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-WIG-010-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "category_id": 2,
+      "name": "Wig xanh navy layer",
+      "description": "Tóc giả xanh navy tỉa layer, dễ phối cùng outfit nhân vật game và anime.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 299000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-11.svg",
+      "sold_count": 23,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-011-Freesize-XANH",
+          "size": "Free size",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-WIG-011-Freesize-TIM",
+          "size": "Free size",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "category_id": 2,
+      "name": "Wig vàng mật ong dài",
+      "description": "Tóc giả vàng mật ong dài, tạo độ bồng bềnh cho các tạo hình fantasy.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 319000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-12.svg",
+      "sold_count": 36,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-012-Freesize-VANG",
+          "size": "Free size",
+          "color": "Vàng kem",
+          "color_hex": "#e9d4a4",
+          "stock": 3
+        },
+        {
+          "sku": "CC-WIG-012-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "category_id": 5,
+      "name": "Kiếm foam chiến binh",
+      "description": "Đạo cụ kiếm làm từ vật liệu nhẹ dùng cho chụp ảnh và biểu diễn cosplay.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 249000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-13.svg",
+      "sold_count": 9,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-013-85cm-BAC",
+          "size": "85 cm",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 10
+        },
+        {
+          "sku": "CC-PROP-013-85cm-XANH",
+          "size": "85 cm",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "category_id": 5,
+      "name": "Trượng phép pha lê",
+      "description": "Trượng phép trang trí phong cách fantasy, tạo điểm nhấn cho bộ ảnh nhân vật.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 289000,
+      "old_price": null,
+      "badge": "NEW",
+      "image": "/images/product-14.svg",
+      "sold_count": 22,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-014-70cm-HONG",
+          "size": "70 cm",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-PROP-014-70cm-TIM",
+          "size": "70 cm",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category_id": 5,
+      "name": "Cánh thiên thần ánh tím",
+      "description": "Đôi cánh nhẹ màu tím nhạt, phù hợp concept fantasy và lễ hội hoá trang.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 359000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-15.svg",
+      "sold_count": 35,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-015-Freesize-HONG",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-PROP-015-Freesize-TIM",
+          "size": "Free size",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "category_id": 5,
+      "name": "Mặt nạ cáo lễ hội",
+      "description": "Mặt nạ cáo trang trí với dây đeo tiện lợi, hợp phong cách lễ hội Nhật Bản.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 129000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-16.svg",
+      "sold_count": 8,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-016-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 3
+        },
+        {
+          "sku": "CC-PROP-016-Freesize-VANG",
+          "size": "Free size",
+          "color": "Vàng kem",
+          "color_hex": "#e9d4a4",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "category_id": 3,
+      "name": "Găng tay chiến binh giả da",
+      "description": "Găng tay phụ kiện giúp hoàn thiện outfit chiến binh, hiệp sĩ hoặc nhân vật game.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 159000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-17.svg",
+      "sold_count": 21,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-017-SM-BAC",
+          "size": "S/M",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 10
+        },
+        {
+          "sku": "CC-ACC-017-SM-TIM",
+          "size": "S/M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-ACC-017-LXL-BAC",
+          "size": "L/XL",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 0
+        },
+        {
+          "sku": "CC-ACC-017-LXL-TIM",
+          "size": "L/XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "category_id": 3,
+      "name": "Vòng cổ mặt trăng bạc",
+      "description": "Vòng cổ mặt trăng phong cách fantasy, dễ phối cùng áo choàng và váy cosplay.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 99000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-18.svg",
+      "sold_count": 34,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-018-Freesize-BAC",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 0
+        },
+        {
+          "sku": "CC-ACC-018-Freesize-XANH",
+          "size": "Free size",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "category_id": 3,
+      "name": "Túi đeo chéo nhân vật chibi",
+      "description": "Túi đeo chéo nhỏ gọn với phong cách chibi dễ thương cho ngày hội anime.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 189000,
+      "old_price": null,
+      "badge": "POPULAR",
+      "image": "/images/product-19.svg",
+      "sold_count": 7,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-019-18x14cm-HONG",
+          "size": "18 x 14 cm",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-ACC-019-18x14cm-TIM",
+          "size": "18 x 14 cm",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "category_id": 3,
+      "name": "Kẹp tóc nơ đôi pastel",
+      "description": "Cặp kẹp tóc nơ pastel giúp hoàn thiện tạo hình idol và nhân vật học đường.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 69000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-20.svg",
+      "sold_count": 20,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-020-Freesize-HONG",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-ACC-020-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 6
+        }
+      ]
+    }
+  ],
+  "vouchers": [
+    {
+      "id": 1,
+      "code": "WELCOME10",
+      "description": "Giảm 10% cho đơn từ 300.000₫",
+      "type": "percent",
+      "value": 10,
+      "min_order": 300000,
+      "max_discount": 100000,
+      "usage_limit": null,
+      "min_points": 0,
+      "expires": "2027-12-31",
+      "active": true,
+      "used": 0
+    },
+    {
+      "id": 2,
+      "code": "FREESHIP30",
+      "description": "Giảm 30.000₫ cho đơn từ 200.000₫",
+      "type": "fixed",
+      "value": 30000,
+      "min_order": 200000,
+      "max_discount": null,
+      "usage_limit": 500,
+      "min_points": 0,
+      "expires": "2027-12-31",
+      "active": true,
+      "used": 0
+    },
+    {
+      "id": 3,
+      "code": "VIP15",
+      "description": "Ưu đãi 15% cho khách VIP (từ 300 điểm)",
+      "type": "percent",
+      "value": 15,
+      "min_order": 500000,
+      "max_discount": 200000,
+      "usage_limit": null,
+      "min_points": 300,
+      "expires": "2027-12-31",
+      "active": true,
+      "used": 0
+    }
+  ],
+  "shipping": [
+    {
+      "code": "ghn",
+      "name": "Giao Hàng Nhanh",
+      "fee": 30000,
+      "eta": "2–3 ngày"
+    },
+    {
+      "code": "ghtk",
+      "name": "Giao Hàng Tiết Kiệm",
+      "fee": 22000,
+      "eta": "3–5 ngày"
+    },
+    {
+      "code": "viettel",
+      "name": "Viettel Post",
+      "fee": 25000,
+      "eta": "3–4 ngày"
+    },
+    {
+      "code": "express",
+      "name": "Hỏa tốc nội thành",
+      "fee": 50000,
+      "eta": "Trong 24 giờ"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "code": "CC1001",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 7,
+          "sku": "CC-UNI-007-S-HONG",
+          "name": "Bộ đồng phục idol sân khấu",
+          "size": "S",
+          "color": "Hồng pastel",
+          "price": 579000,
+          "qty": 2,
+          "image": "/images/product-07.svg"
+        }
+      ],
+      "subtotal": 1158000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 1188000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-25T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-25T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-25T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1002,
+      "code": "CC1002",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 11,
+          "sku": "CC-WIG-011-Freesize-XANH",
+          "name": "Wig xanh navy layer",
+          "size": "Free size",
+          "color": "Xanh pastel",
+          "price": 299000,
+          "qty": 1,
+          "image": "/images/product-11.svg"
+        }
+      ],
+      "subtotal": 299000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 329000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-22T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-22T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-22T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1003,
+      "code": "CC1003",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 17,
+          "sku": "CC-ACC-017-SM-BAC",
+          "name": "Găng tay chiến binh giả da",
+          "size": "S/M",
+          "color": "Bạc xám",
+          "price": 159000,
+          "qty": 1,
+          "image": "/images/product-17.svg"
+        }
+      ],
+      "subtotal": 159000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 189000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": false,
+      "status": "cancelled",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-12T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "cancelled",
+          "at": "2026-11-12T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-12T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1004,
+      "code": "CC1004",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 11,
+          "sku": "CC-WIG-011-Freesize-XANH",
+          "name": "Wig xanh navy layer",
+          "size": "Free size",
+          "color": "Xanh pastel",
+          "price": 299000,
+          "qty": 2,
+          "image": "/images/product-11.svg"
+        }
+      ],
+      "subtotal": 598000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 628000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-16T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-16T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-16T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1005,
+      "code": "CC1005",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 1,
+          "sku": "CC-COS-001-S-TIM",
+          "name": "Áo choàng pháp sư bóng đêm",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 589000,
+          "qty": 1,
+          "image": "/images/product-01.svg"
+        }
+      ],
+      "subtotal": 589000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 619000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-23T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-23T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-23T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1006,
+      "code": "CC1006",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 13,
+          "sku": "CC-PROP-013-85cm-BAC",
+          "name": "Kiếm foam chiến binh",
+          "size": "85 cm",
+          "color": "Bạc xám",
+          "price": 249000,
+          "qty": 2,
+          "image": "/images/product-13.svg"
+        }
+      ],
+      "subtotal": 498000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 528000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-24T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-24T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-24T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1007,
+      "code": "CC1007",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 14,
+          "sku": "CC-PROP-014-70cm-HONG",
+          "name": "Trượng phép pha lê",
+          "size": "70 cm",
+          "color": "Hồng pastel",
+          "price": 289000,
+          "qty": 1,
+          "image": "/images/product-14.svg"
+        }
+      ],
+      "subtotal": 289000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 319000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-09T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-09T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-09T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1008,
+      "code": "CC1008",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 10,
+          "sku": "CC-WIG-010-Freesize-HONG",
+          "name": "Wig hồng pastel bob",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "price": 269000,
+          "qty": 2,
+          "image": "/images/product-10.svg"
+        }
+      ],
+      "subtotal": 538000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 568000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-27T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-27T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-27T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1009,
+      "code": "CC1009",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 8,
+          "sku": "CC-UNI-008-S-XANH",
+          "name": "Đồng phục câu lạc bộ thể thao",
+          "size": "S",
+          "color": "Xanh pastel",
+          "price": 399000,
+          "qty": 2,
+          "image": "/images/product-08.svg"
+        }
+      ],
+      "subtotal": 798000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 828000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-09T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-09T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-09T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1010,
+      "code": "CC1010",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 15,
+          "sku": "CC-PROP-015-Freesize-HONG",
+          "name": "Cánh thiên thần ánh tím",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "price": 359000,
+          "qty": 2,
+          "image": "/images/product-15.svg"
+        }
+      ],
+      "subtotal": 718000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 748000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-12-04T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "confirmed",
+          "at": "2026-12-05T02:40:50.078Z",
+          "note": ""
+        },
+        {
+          "status": "packing",
+          "at": "2026-12-05T02:40:50.600Z",
+          "note": ""
+        },
+        {
+          "status": "shipping",
+          "at": "2026-12-05T02:40:51.414Z",
+          "note": ""
+        },
+        {
+          "status": "shipping",
+          "at": "2026-12-05T02:40:52.472Z",
+          "note": "Đã nhận tiền"
+        },
+        {
+          "status": "completed",
+          "at": "2026-12-05T02:40:54.000Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-04T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1011,
+      "code": "CC1011",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 8,
+          "sku": "CC-UNI-008-S-XANH",
+          "name": "Đồng phục câu lạc bộ thể thao",
+          "size": "S",
+          "color": "Xanh pastel",
+          "price": 399000,
+          "qty": 2,
+          "image": "/images/product-08.svg"
+        }
+      ],
+      "subtotal": 798000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 828000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": false,
+      "status": "cancelled",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-25T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "cancelled",
+          "at": "2026-11-25T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-25T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1012,
+      "code": "CC1012",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 12,
+          "sku": "CC-WIG-012-Freesize-VANG",
+          "name": "Wig vàng mật ong dài",
+          "size": "Free size",
+          "color": "Vàng kem",
+          "price": 319000,
+          "qty": 1,
+          "image": "/images/product-12.svg"
+        }
+      ],
+      "subtotal": 319000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 349000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-12-03T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-12-03T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-03T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1013,
+      "code": "CC1013",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 14,
+          "sku": "CC-PROP-014-70cm-HONG",
+          "name": "Trượng phép pha lê",
+          "size": "70 cm",
+          "color": "Hồng pastel",
+          "price": 289000,
+          "qty": 2,
+          "image": "/images/product-14.svg"
+        }
+      ],
+      "subtotal": 578000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 608000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-21T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-21T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-21T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1014,
+      "code": "CC1014",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 20,
+          "sku": "CC-ACC-020-Freesize-HONG",
+          "name": "Kẹp tóc nơ đôi pastel",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "price": 69000,
+          "qty": 1,
+          "image": "/images/product-20.svg"
+        }
+      ],
+      "subtotal": 69000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 99000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-10T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-10T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-10T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1015,
+      "code": "CC1015",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 18,
+          "sku": "CC-ACC-018-Freesize-BAC",
+          "name": "Vòng cổ mặt trăng bạc",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "price": 99000,
+          "qty": 2,
+          "image": "/images/product-18.svg"
+        }
+      ],
+      "subtotal": 198000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 228000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-19T02:31:57.238Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-19T02:31:57.238Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-19T02:31:57.238Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1016,
+      "code": "CC1016",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 12,
+          "sku": "CC-WIG-012-Freesize-VANG",
+          "name": "Wig vàng mật ong dài",
+          "size": "Free size",
+          "color": "Vàng kem",
+          "price": 319000,
+          "qty": 2,
+          "image": "/images/product-12.svg"
+        }
+      ],
+      "subtotal": 638000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 668000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-08T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-08T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-08T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1017,
+      "code": "CC1017",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 11,
+          "sku": "CC-WIG-011-Freesize-XANH",
+          "name": "Wig xanh navy layer",
+          "size": "Free size",
+          "color": "Xanh pastel",
+          "price": 299000,
+          "qty": 1,
+          "image": "/images/product-11.svg"
+        }
+      ],
+      "subtotal": 299000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 329000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-27T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-27T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-27T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1018,
+      "code": "CC1018",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 1,
+          "sku": "CC-COS-001-S-TIM",
+          "name": "Áo choàng pháp sư bóng đêm",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 589000,
+          "qty": 1,
+          "image": "/images/product-01.svg"
+        }
+      ],
+      "subtotal": 589000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 619000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-06T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-06T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-06T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1019,
+      "code": "CC1019",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 9,
+          "sku": "CC-WIG-009-Freesize-BAC",
+          "name": "Wig bạc dài fantasy 80cm",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "price": 329000,
+          "qty": 1,
+          "image": "/images/product-09.svg"
+        }
+      ],
+      "subtotal": 329000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 359000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-26T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-26T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-26T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1020,
+      "code": "CC1020",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 1,
+          "sku": "CC-COS-001-S-TIM",
+          "name": "Áo choàng pháp sư bóng đêm",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 589000,
+          "qty": 1,
+          "image": "/images/product-01.svg"
+        }
+      ],
+      "subtotal": 589000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 619000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-16T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-16T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-16T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1021,
+      "code": "CC1021",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 3,
+          "sku": "CC-COS-003-S-TIM",
+          "name": "Trang phục nữ hiệp sĩ ánh trăng",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 899000,
+          "qty": 2,
+          "image": "/images/product-03.svg"
+        }
+      ],
+      "subtotal": 1798000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 1828000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-27T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-27T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-27T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1022,
+      "code": "CC1022",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 4,
+          "sku": "CC-COS-004-M-XANH",
+          "name": "Áo khoác đội trưởng phi hành đoàn",
+          "size": "M",
+          "color": "Xanh pastel",
+          "price": 649000,
+          "qty": 1,
+          "image": "/images/product-04.svg"
+        }
+      ],
+      "subtotal": 649000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 679000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-18T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-18T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-18T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1023,
+      "code": "CC1023",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 8,
+          "sku": "CC-UNI-008-S-XANH",
+          "name": "Đồng phục câu lạc bộ thể thao",
+          "size": "S",
+          "color": "Xanh pastel",
+          "price": 399000,
+          "qty": 1,
+          "image": "/images/product-08.svg"
+        }
+      ],
+      "subtotal": 399000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 429000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-09T02:31:57.240Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-09T02:31:57.240Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-09T02:31:57.240Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1024,
+      "code": "CC1024",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 4,
+          "sku": "CC-COS-004-M-XANH",
+          "name": "Áo khoác đội trưởng phi hành đoàn",
+          "size": "M",
+          "color": "Xanh pastel",
+          "price": 649000,
+          "qty": 2,
+          "image": "/images/product-04.svg"
+        }
+      ],
+      "subtotal": 1298000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 1328000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-20T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-20T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-20T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1025,
+      "code": "CC1025",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 17,
+          "sku": "CC-ACC-017-SM-BAC",
+          "name": "Găng tay chiến binh giả da",
+          "size": "S/M",
+          "color": "Bạc xám",
+          "price": 159000,
+          "qty": 2,
+          "image": "/images/product-17.svg"
+        }
+      ],
+      "subtotal": 318000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 348000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-11T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-11T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-11T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1026,
+      "code": "CC1026",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 14,
+          "sku": "CC-PROP-014-70cm-HONG",
+          "name": "Trượng phép pha lê",
+          "size": "70 cm",
+          "color": "Hồng pastel",
+          "price": 289000,
+          "qty": 1,
+          "image": "/images/product-14.svg"
+        }
+      ],
+      "subtotal": 289000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 319000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-12-03T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-12-03T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-03T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1027,
+      "code": "CC1027",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 3,
+          "sku": "CC-COS-003-S-TIM",
+          "name": "Trang phục nữ hiệp sĩ ánh trăng",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 899000,
+          "qty": 1,
+          "image": "/images/product-03.svg"
+        }
+      ],
+      "subtotal": 899000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 929000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-15T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-15T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-15T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1028,
+      "code": "CC1028",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 9,
+          "sku": "CC-WIG-009-Freesize-BAC",
+          "name": "Wig bạc dài fantasy 80cm",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "price": 329000,
+          "qty": 1,
+          "image": "/images/product-09.svg"
+        }
+      ],
+      "subtotal": 329000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 359000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-08T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-08T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-08T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1029,
+      "code": "CC1029",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 19,
+          "sku": "CC-ACC-019-18x14cm-HONG",
+          "name": "Túi đeo chéo nhân vật chibi",
+          "size": "18 x 14 cm",
+          "color": "Hồng pastel",
+          "price": 189000,
+          "qty": 1,
+          "image": "/images/product-19.svg"
+        }
+      ],
+      "subtotal": 189000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 219000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": false,
+      "status": "cancelled",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-30T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "cancelled",
+          "at": "2026-11-30T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-30T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1030,
+      "code": "CC1030",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 20,
+          "sku": "CC-ACC-020-Freesize-HONG",
+          "name": "Kẹp tóc nơ đôi pastel",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "price": 69000,
+          "qty": 1,
+          "image": "/images/product-20.svg"
+        }
+      ],
+      "subtotal": 69000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 99000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-13T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-13T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-13T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1031,
+      "code": "CC1031",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 19,
+          "sku": "CC-ACC-019-18x14cm-HONG",
+          "name": "Túi đeo chéo nhân vật chibi",
+          "size": "18 x 14 cm",
+          "color": "Hồng pastel",
+          "price": 189000,
+          "qty": 2,
+          "image": "/images/product-19.svg"
+        }
+      ],
+      "subtotal": 378000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 408000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-06T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-06T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-06T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1032,
+      "code": "CC1032",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 2,
+          "sku": "CC-COS-002-S-BAC",
+          "name": "Bộ đồng phục thợ săn quỷ",
+          "size": "S",
+          "color": "Bạc xám",
+          "price": 729000,
+          "qty": 2,
+          "image": "/images/product-02.svg"
+        }
+      ],
+      "subtotal": 1458000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 1488000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-30T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-30T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-30T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1033,
+      "code": "CC1033",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 15,
+          "sku": "CC-PROP-015-Freesize-HONG",
+          "name": "Cánh thiên thần ánh tím",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "price": 359000,
+          "qty": 1,
+          "image": "/images/product-15.svg"
+        }
+      ],
+      "subtotal": 359000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 389000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-13T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-13T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-13T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1034,
+      "code": "CC1034",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 7,
+          "sku": "CC-UNI-007-S-HONG",
+          "name": "Bộ đồng phục idol sân khấu",
+          "size": "S",
+          "color": "Hồng pastel",
+          "price": 579000,
+          "qty": 1,
+          "image": "/images/product-07.svg"
+        }
+      ],
+      "subtotal": 579000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 609000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-07T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-07T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-07T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1035,
+      "code": "CC1035",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 3,
+          "sku": "CC-COS-003-S-TIM",
+          "name": "Trang phục nữ hiệp sĩ ánh trăng",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 899000,
+          "qty": 2,
+          "image": "/images/product-03.svg"
+        }
+      ],
+      "subtotal": 1798000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 1828000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-12-02T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-12-02T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-02T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1036,
+      "code": "CC1036",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 9,
+          "sku": "CC-WIG-009-Freesize-BAC",
+          "name": "Wig bạc dài fantasy 80cm",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "price": 329000,
+          "qty": 1,
+          "image": "/images/product-09.svg"
+        }
+      ],
+      "subtotal": 329000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 359000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-16T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-16T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-16T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1037,
+      "code": "CC1037",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 13,
+          "sku": "CC-PROP-013-85cm-BAC",
+          "name": "Kiếm foam chiến binh",
+          "size": "85 cm",
+          "color": "Bạc xám",
+          "price": 249000,
+          "qty": 1,
+          "image": "/images/product-13.svg"
+        }
+      ],
+      "subtotal": 249000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 279000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-11T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-11T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-11T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1038,
+      "code": "CC1038",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 2,
+          "sku": "CC-COS-002-S-BAC",
+          "name": "Bộ đồng phục thợ săn quỷ",
+          "size": "S",
+          "color": "Bạc xám",
+          "price": 729000,
+          "qty": 1,
+          "image": "/images/product-02.svg"
+        }
+      ],
+      "subtotal": 729000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 759000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-06T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-06T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-06T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1039,
+      "code": "CC1039",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 1,
+          "sku": "CC-COS-001-S-TIM",
+          "name": "Áo choàng pháp sư bóng đêm",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 589000,
+          "qty": 1,
+          "image": "/images/product-01.svg"
+        }
+      ],
+      "subtotal": 589000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 619000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-22T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-22T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-22T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1040,
+      "code": "CC1040",
+      "userId": 4,
+      "name": "Võ Khánh Linh",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 18,
+          "sku": "CC-ACC-018-Freesize-BAC",
+          "name": "Vòng cổ mặt trăng bạc",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "price": 99000,
+          "qty": 2,
+          "image": "/images/product-18.svg"
+        }
+      ],
+      "subtotal": 198000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 228000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-17T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-17T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-17T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1041,
+      "code": "CC1041",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 20,
+          "sku": "CC-ACC-020-Freesize-HONG",
+          "name": "Kẹp tóc nơ đôi pastel",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "price": 69000,
+          "qty": 2,
+          "image": "/images/product-20.svg"
+        }
+      ],
+      "subtotal": 138000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 168000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "qr",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-13T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-13T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-13T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1042,
+      "code": "CC1042",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 12,
+          "sku": "CC-WIG-012-Freesize-VANG",
+          "name": "Wig vàng mật ong dài",
+          "size": "Free size",
+          "color": "Vàng kem",
+          "price": 319000,
+          "qty": 1,
+          "image": "/images/product-12.svg"
+        }
+      ],
+      "subtotal": 319000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 349000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-30T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-30T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-30T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1043,
+      "code": "CC1043",
+      "userId": 6,
+      "name": "Lê Bảo Ngọc",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 2,
+          "sku": "CC-COS-002-S-BAC",
+          "name": "Bộ đồng phục thợ săn quỷ",
+          "size": "S",
+          "color": "Bạc xám",
+          "price": 729000,
+          "qty": 2,
+          "image": "/images/product-02.svg"
+        }
+      ],
+      "subtotal": 1458000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 1488000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-26T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-26T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-26T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1044,
+      "code": "CC1044",
+      "userId": 5,
+      "name": "Trần Minh Khang",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 16,
+          "sku": "CC-PROP-016-Freesize-CAM",
+          "name": "Mặt nạ cáo lễ hội",
+          "size": "Free size",
+          "color": "Cam đào",
+          "price": 129000,
+          "qty": 1,
+          "image": "/images/product-16.svg"
+        }
+      ],
+      "subtotal": 129000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 159000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-23T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-23T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-23T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1045,
+      "code": "CC1045",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "items": [
+        {
+          "productId": 1,
+          "sku": "CC-COS-001-S-TIM",
+          "name": "Áo choàng pháp sư bóng đêm",
+          "size": "S",
+          "color": "Tím oải hương",
+          "price": 589000,
+          "qty": 2,
+          "image": "/images/product-01.svg"
+        }
+      ],
+      "subtotal": 1178000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 1208000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-11-10T02:31:57.241Z",
+          "note": "Đặt hàng"
+        },
+        {
+          "status": "completed",
+          "at": "2026-11-10T02:31:57.241Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-11-10T02:31:57.241Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0,
+      "note": ""
+    },
+    {
+      "id": 1046,
+      "code": "CC1046",
+      "userId": 3,
+      "name": "Khách hàng demo",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "note": "",
+      "items": [
+        {
+          "productId": 1,
+          "sku": "CC-COS-001-M-XANH",
+          "name": "Áo choàng pháp sư bóng đêm",
+          "size": "M",
+          "color": "Xanh pastel",
+          "price": 589000,
+          "qty": 1,
+          "image": "/images/product-01.svg"
+        }
+      ],
+      "subtotal": 589000,
+      "discount": 0,
+      "shippingFee": 30000,
+      "total": 619000,
+      "voucher": null,
+      "shipping": "ghn",
+      "payment": "cod",
+      "paid": true,
+      "status": "completed",
+      "events": [
+        {
+          "status": "pending",
+          "at": "2026-12-05T02:39:45.949Z",
+          "note": "Đặt hàng thành công"
+        },
+        {
+          "status": "confirmed",
+          "at": "2026-12-05T02:40:43.328Z",
+          "note": ""
+        },
+        {
+          "status": "packing",
+          "at": "2026-12-05T02:40:44.555Z",
+          "note": ""
+        },
+        {
+          "status": "shipping",
+          "at": "2026-12-05T02:40:45.068Z",
+          "note": ""
+        },
+        {
+          "status": "completed",
+          "at": "2026-12-05T02:40:46.210Z",
+          "note": ""
+        }
+      ],
+      "createdAt": "2026-12-05T02:39:45.949Z",
+      "pointsUsed": 0,
+      "pointsDiscount": 0
+    }
+  ],
+  "seq": 1046,
+  "meta": {
+    "version": 3
+  },
+  "bankTx": []
+}

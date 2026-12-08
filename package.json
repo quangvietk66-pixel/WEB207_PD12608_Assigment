@@ -1,0 +1,15 @@
+{
+  "name": "cosplay-shop-v3",
+  "version": "3.0.0",
+  "description": "CosplayVerse – Web bán đồ cosplay (Vue 3 + Bootstrap 5 + Node.js REST API + JSON database)",
+  "main": "backend/server.js",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "seed": "node backend/config/seed.js --force"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}

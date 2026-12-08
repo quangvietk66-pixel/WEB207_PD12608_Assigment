@@ -1,0 +1,11 @@
+const { route } = require('./router')
+const auth = require('../middleware/auth')
+const c = require('../controllers/auth.controller')
+
+route('POST', '/api/auth/register', c.register)
+route('POST', '/api/auth/login', c.login)
+route('POST', '/api/auth/logout', c.logout)
+route('GET', '/api/auth/me', c.me)
+route('PUT', '/api/auth/profile', auth.login, c.profile)
+route('PUT', '/api/auth/password', auth.login, c.password)
+route('GET', '/api/my/points', auth.login, c.points)

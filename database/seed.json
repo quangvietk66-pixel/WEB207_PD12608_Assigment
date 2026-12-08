@@ -1,0 +1,1151 @@
+{
+  "_note": "Dữ liệu gốc để tạo database/data.json lần đầu hoặc khi chạy: npm run seed (mật khẩu ở đây chỉ là tài khoản demo, sẽ được băm khi tạo database)",
+  "users": [
+    {
+      "username": "admin",
+      "name": "Quản trị viên",
+      "email": "admin@mail.com",
+      "phone": "0968490740",
+      "address": "Hải Châu, Đà Nẵng",
+      "password": "Admin@123",
+      "role": "admin"
+    },
+    {
+      "username": "nhanvien",
+      "name": "Nhân viên bán hàng",
+      "email": "nhanvien@mail.com",
+      "phone": "0991398533",
+      "address": "Hải Châu, Đà Nẵng",
+      "password": "Staff@123",
+      "role": "staff"
+    },
+    {
+      "username": "khachhang",
+      "name": "Khách hàng demo",
+      "email": "khachhang@mail.com",
+      "phone": "0936783178",
+      "address": "Hải Châu, Đà Nẵng",
+      "password": "Khach@123",
+      "role": "user"
+    },
+    {
+      "username": "linh",
+      "name": "Võ Khánh Linh",
+      "email": "linh@mail.com",
+      "phone": "0919366898",
+      "address": "Hải Châu, Đà Nẵng",
+      "password": "Khach@123",
+      "role": "user"
+    },
+    {
+      "username": "khang",
+      "name": "Trần Minh Khang",
+      "email": "khang@mail.com",
+      "phone": "0930538580",
+      "address": "Hải Châu, Đà Nẵng",
+      "password": "Khach@123",
+      "role": "user"
+    },
+    {
+      "username": "ngoc",
+      "name": "Lê Bảo Ngọc",
+      "email": "ngoc@mail.com",
+      "phone": "0978353780",
+      "address": "Hải Châu, Đà Nẵng",
+      "password": "Khach@123",
+      "role": "user"
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "slug": "costume",
+      "name": "Set đồ Cosplay",
+      "icon": "🎭",
+      "description": "Các bộ trang phục hoàn chỉnh",
+      "size_chart": {
+        "headers": [
+          "Size",
+          "Chiều cao (cm)",
+          "Cân nặng (kg)",
+          "Ngực (cm)",
+          "Eo (cm)"
+        ],
+        "rows": [
+          [
+            "S",
+            "150–158",
+            "40–48",
+            "80–85",
+            "62–66"
+          ],
+          [
+            "M",
+            "158–165",
+            "48–55",
+            "85–90",
+            "66–70"
+          ],
+          [
+            "L",
+            "165–172",
+            "55–63",
+            "90–95",
+            "70–76"
+          ],
+          [
+            "XL",
+            "170–178",
+            "63–72",
+            "95–102",
+            "76–84"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "slug": "wig",
+      "name": "Tóc giả riêng",
+      "icon": "💇",
+      "description": "Wig và tóc giả theo nhân vật",
+      "size_chart": {
+        "headers": [
+          "Loại",
+          "Vòng đầu (cm)",
+          "Ghi chú"
+        ],
+        "rows": [
+          [
+            "Free size",
+            "54–60",
+            "Có dây điều chỉnh bên trong"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "slug": "accessory",
+      "name": "Phụ kiện Cosplay",
+      "icon": "🎀",
+      "description": "Phụ kiện nhỏ hoàn thiện outfit",
+      "size_chart": null
+    },
+    {
+      "id": 4,
+      "slug": "uniform",
+      "name": "Đồng phục Anime",
+      "icon": "🎒",
+      "description": "Phong cách học đường",
+      "size_chart": {
+        "headers": [
+          "Size",
+          "Chiều cao (cm)",
+          "Cân nặng (kg)",
+          "Ngực (cm)",
+          "Eo (cm)"
+        ],
+        "rows": [
+          [
+            "S",
+            "150–158",
+            "40–48",
+            "80–85",
+            "62–66"
+          ],
+          [
+            "M",
+            "158–165",
+            "48–55",
+            "85–90",
+            "66–70"
+          ],
+          [
+            "L",
+            "165–172",
+            "55–63",
+            "90–95",
+            "70–76"
+          ],
+          [
+            "XL",
+            "170–178",
+            "63–72",
+            "95–102",
+            "76–84"
+          ]
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "slug": "prop",
+      "name": "Đạo cụ riêng",
+      "icon": "⚔️",
+      "description": "Kiếm, trượng, mặt nạ và props",
+      "size_chart": null
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category_id": 1,
+      "name": "Áo choàng pháp sư bóng đêm",
+      "description": "Áo choàng phong cách fantasy với mũ trùm rộng, phù hợp chụp ảnh concept và sự kiện cosplay.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 589000,
+      "old_price": 650000,
+      "badge": "BESTSELLER",
+      "image": "/images/product-01.svg",
+      "sold_count": 13,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-001-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 10
+        },
+        {
+          "sku": "CC-COS-001-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-001-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 15
+        },
+        {
+          "sku": "CC-COS-001-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 4
+        },
+        {
+          "sku": "CC-COS-001-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-001-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 9
+        },
+        {
+          "sku": "CC-COS-001-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 11
+        },
+        {
+          "sku": "CC-COS-001-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 14
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "category_id": 1,
+      "name": "Bộ đồng phục thợ săn quỷ",
+      "description": "Bộ trang phục cảm hứng anime hành động, gồm áo khoác và quần đồng bộ.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 729000,
+      "old_price": null,
+      "badge": "HOT",
+      "image": "/images/product-02.svg",
+      "sold_count": 26,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-002-S-BAC",
+          "size": "S",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 3
+        },
+        {
+          "sku": "CC-COS-002-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-002-M-BAC",
+          "size": "M",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 8
+        },
+        {
+          "sku": "CC-COS-002-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 11
+        },
+        {
+          "sku": "CC-COS-002-L-BAC",
+          "size": "L",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-002-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 16
+        },
+        {
+          "sku": "CC-COS-002-XL-BAC",
+          "size": "XL",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 4
+        },
+        {
+          "sku": "CC-COS-002-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "category_id": 1,
+      "name": "Trang phục nữ hiệp sĩ ánh trăng",
+      "description": "Thiết kế fantasy với các chi tiết trang trí ánh kim, phù hợp cosplay và sân khấu.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 899000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-03.svg",
+      "sold_count": 39,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-003-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 10
+        },
+        {
+          "sku": "CC-COS-003-S-BAC",
+          "size": "S",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-003-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 15
+        },
+        {
+          "sku": "CC-COS-003-M-BAC",
+          "size": "M",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 4
+        },
+        {
+          "sku": "CC-COS-003-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-003-L-BAC",
+          "size": "L",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 9
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "category_id": 1,
+      "name": "Áo khoác đội trưởng phi hành đoàn",
+      "description": "Áo khoác phong cách sci-fi cho buổi chụp ảnh nhóm hoặc hội chợ.",
+      "material": "Polyester cao cấp, lót cotton mềm, đường may chắc chắn",
+      "price": 649000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-04.svg",
+      "sold_count": 12,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-COS-004-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-COS-004-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        },
+        {
+          "sku": "CC-COS-004-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 8
+        },
+        {
+          "sku": "CC-COS-004-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 11
+        },
+        {
+          "sku": "CC-COS-004-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-COS-004-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 16
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "category_id": 4,
+      "name": "Bộ thủy thủ học viện anime",
+      "description": "Đồng phục học viện phong cách anime, dễ phối cùng tất cao cổ và phụ kiện.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 459000,
+      "old_price": null,
+      "badge": "POPULAR",
+      "image": "/images/product-05.svg",
+      "sold_count": 25,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-005-S-HONG",
+          "size": "S",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-UNI-005-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-005-M-HONG",
+          "size": "M",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 15
+        },
+        {
+          "sku": "CC-UNI-005-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 4
+        },
+        {
+          "sku": "CC-UNI-005-L-HONG",
+          "size": "L",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 6
+        },
+        {
+          "sku": "CC-UNI-005-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 9
+        },
+        {
+          "sku": "CC-UNI-005-XL-HONG",
+          "size": "XL",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 11
+        },
+        {
+          "sku": "CC-UNI-005-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 0
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "category_id": 4,
+      "name": "Đồng phục học viện phép thuật",
+      "description": "Áo khoác học viện cùng cà vạt tạo cảm giác cổ điển, bí ẩn.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 529000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-06.svg",
+      "sold_count": 38,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-006-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 3
+        },
+        {
+          "sku": "CC-UNI-006-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 6
+        },
+        {
+          "sku": "CC-UNI-006-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 8
+        },
+        {
+          "sku": "CC-UNI-006-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 11
+        },
+        {
+          "sku": "CC-UNI-006-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-006-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-006-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-006-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "category_id": 4,
+      "name": "Bộ đồng phục idol sân khấu",
+      "description": "Outfit idol với điểm nhấn nơ và viền trang trí, phù hợp biểu diễn nhóm.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 579000,
+      "old_price": null,
+      "badge": "NEW",
+      "image": "/images/product-07.svg",
+      "sold_count": 11,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-007-S-HONG",
+          "size": "S",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-UNI-007-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-007-M-HONG",
+          "size": "M",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 15
+        },
+        {
+          "sku": "CC-UNI-007-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-007-L-HONG",
+          "size": "L",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-007-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 9
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "category_id": 4,
+      "name": "Đồng phục câu lạc bộ thể thao",
+      "description": "Bộ đồ thể thao phong cách anime, thoải mái cho hoạt động và chụp ảnh.",
+      "material": "Vải kate pha cotton, thoáng mát, ít nhăn",
+      "price": 399000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-08.svg",
+      "sold_count": 24,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-UNI-008-S-XANH",
+          "size": "S",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-UNI-008-S-TIM",
+          "size": "S",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-008-M-XANH",
+          "size": "M",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 0
+        },
+        {
+          "sku": "CC-UNI-008-M-TIM",
+          "size": "M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 11
+        },
+        {
+          "sku": "CC-UNI-008-L-XANH",
+          "size": "L",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        },
+        {
+          "sku": "CC-UNI-008-L-TIM",
+          "size": "L",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 16
+        },
+        {
+          "sku": "CC-UNI-008-XL-XANH",
+          "size": "XL",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 4
+        },
+        {
+          "sku": "CC-UNI-008-XL-TIM",
+          "size": "XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "category_id": 2,
+      "name": "Wig bạc dài fantasy 80cm",
+      "description": "Tóc giả sợi tổng hợp màu bạc, có thể tạo kiểu nhẹ bằng dụng cụ phù hợp nhiệt độ thấp.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 329000,
+      "old_price": null,
+      "badge": "BESTSELLER",
+      "image": "/images/product-09.svg",
+      "sold_count": 37,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-009-Freesize-BAC",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 0
+        },
+        {
+          "sku": "CC-WIG-009-Freesize-TIM",
+          "size": "Free size",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "category_id": 2,
+      "name": "Wig hồng pastel bob",
+      "description": "Tóc giả bob màu hồng pastel, phù hợp nhân vật dễ thương và phong cách idol.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 269000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-10.svg",
+      "sold_count": 10,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-010-Freesize-HONG",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-WIG-010-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "category_id": 2,
+      "name": "Wig xanh navy layer",
+      "description": "Tóc giả xanh navy tỉa layer, dễ phối cùng outfit nhân vật game và anime.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 299000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-11.svg",
+      "sold_count": 23,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-011-Freesize-XANH",
+          "size": "Free size",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-WIG-011-Freesize-TIM",
+          "size": "Free size",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "category_id": 2,
+      "name": "Wig vàng mật ong dài",
+      "description": "Tóc giả vàng mật ong dài, tạo độ bồng bềnh cho các tạo hình fantasy.",
+      "material": "Sợi tổng hợp chịu nhiệt (≤130°C), lưới đội đầu co giãn",
+      "price": 319000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-12.svg",
+      "sold_count": 36,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-WIG-012-Freesize-VANG",
+          "size": "Free size",
+          "color": "Vàng kem",
+          "color_hex": "#e9d4a4",
+          "stock": 3
+        },
+        {
+          "sku": "CC-WIG-012-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "category_id": 5,
+      "name": "Kiếm foam chiến binh",
+      "description": "Đạo cụ kiếm làm từ vật liệu nhẹ dùng cho chụp ảnh và biểu diễn cosplay.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 249000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-13.svg",
+      "sold_count": 9,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-013-85cm-BAC",
+          "size": "85 cm",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 10
+        },
+        {
+          "sku": "CC-PROP-013-85cm-XANH",
+          "size": "85 cm",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "category_id": 5,
+      "name": "Trượng phép pha lê",
+      "description": "Trượng phép trang trí phong cách fantasy, tạo điểm nhấn cho bộ ảnh nhân vật.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 289000,
+      "old_price": null,
+      "badge": "NEW",
+      "image": "/images/product-14.svg",
+      "sold_count": 22,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-014-70cm-HONG",
+          "size": "70 cm",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-PROP-014-70cm-TIM",
+          "size": "70 cm",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "category_id": 5,
+      "name": "Cánh thiên thần ánh tím",
+      "description": "Đôi cánh nhẹ màu tím nhạt, phù hợp concept fantasy và lễ hội hoá trang.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 359000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-15.svg",
+      "sold_count": 35,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-015-Freesize-HONG",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-PROP-015-Freesize-TIM",
+          "size": "Free size",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "category_id": 5,
+      "name": "Mặt nạ cáo lễ hội",
+      "description": "Mặt nạ cáo trang trí với dây đeo tiện lợi, hợp phong cách lễ hội Nhật Bản.",
+      "material": "Foam EVA nhẹ, sơn acrylic, lõi nhựa PVC",
+      "price": 129000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-16.svg",
+      "sold_count": 8,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-PROP-016-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 3
+        },
+        {
+          "sku": "CC-PROP-016-Freesize-VANG",
+          "size": "Free size",
+          "color": "Vàng kem",
+          "color_hex": "#e9d4a4",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "category_id": 3,
+      "name": "Găng tay chiến binh giả da",
+      "description": "Găng tay phụ kiện giúp hoàn thiện outfit chiến binh, hiệp sĩ hoặc nhân vật game.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 159000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-17.svg",
+      "sold_count": 21,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-017-SM-BAC",
+          "size": "S/M",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 10
+        },
+        {
+          "sku": "CC-ACC-017-SM-TIM",
+          "size": "S/M",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 0
+        },
+        {
+          "sku": "CC-ACC-017-LXL-BAC",
+          "size": "L/XL",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 0
+        },
+        {
+          "sku": "CC-ACC-017-LXL-TIM",
+          "size": "L/XL",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "category_id": 3,
+      "name": "Vòng cổ mặt trăng bạc",
+      "description": "Vòng cổ mặt trăng phong cách fantasy, dễ phối cùng áo choàng và váy cosplay.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 99000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-18.svg",
+      "sold_count": 34,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-018-Freesize-BAC",
+          "size": "Free size",
+          "color": "Bạc xám",
+          "color_hex": "#b8b2bd",
+          "stock": 0
+        },
+        {
+          "sku": "CC-ACC-018-Freesize-XANH",
+          "size": "Free size",
+          "color": "Xanh pastel",
+          "color_hex": "#7fa8e0",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "category_id": 3,
+      "name": "Túi đeo chéo nhân vật chibi",
+      "description": "Túi đeo chéo nhỏ gọn với phong cách chibi dễ thương cho ngày hội anime.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 189000,
+      "old_price": null,
+      "badge": "POPULAR",
+      "image": "/images/product-19.svg",
+      "sold_count": 7,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-019-18x14cm-HONG",
+          "size": "18 x 14 cm",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 10
+        },
+        {
+          "sku": "CC-ACC-019-18x14cm-TIM",
+          "size": "18 x 14 cm",
+          "color": "Tím oải hương",
+          "color_hex": "#b9a5ec",
+          "stock": 13
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "category_id": 3,
+      "name": "Kẹp tóc nơ đôi pastel",
+      "description": "Cặp kẹp tóc nơ pastel giúp hoàn thiện tạo hình idol và nhân vật học đường.",
+      "material": "Hợp kim mạ bạc / da PU / vải canvas tuỳ sản phẩm",
+      "price": 69000,
+      "old_price": null,
+      "badge": null,
+      "image": "/images/product-20.svg",
+      "sold_count": 20,
+      "active": true,
+      "variants": [
+        {
+          "sku": "CC-ACC-020-Freesize-HONG",
+          "size": "Free size",
+          "color": "Hồng pastel",
+          "color_hex": "#f06fa0",
+          "stock": 3
+        },
+        {
+          "sku": "CC-ACC-020-Freesize-CAM",
+          "size": "Free size",
+          "color": "Cam đào",
+          "color_hex": "#e9a98c",
+          "stock": 6
+        }
+      ]
+    }
+  ],
+  "vouchers": [
+    {
+      "id": 1,
+      "code": "WELCOME10",
+      "description": "Giảm 10% cho đơn từ 300.000₫",
+      "type": "percent",
+      "value": 10,
+      "min_order": 300000,
+      "max_discount": 100000,
+      "usage_limit": null,
+      "min_points": 0,
+      "expires": "2027-12-31",
+      "active": true,
+      "used": 0
+    },
+    {
+      "id": 2,
+      "code": "FREESHIP30",
+      "description": "Giảm 30.000₫ cho đơn từ 200.000₫",
+      "type": "fixed",
+      "value": 30000,
+      "min_order": 200000,
+      "max_discount": null,
+      "usage_limit": 500,
+      "min_points": 0,
+      "expires": "2027-12-31",
+      "active": true,
+      "used": 0
+    },
+    {
+      "id": 3,
+      "code": "VIP15",
+      "description": "Ưu đãi 15% cho khách VIP (từ 300 điểm)",
+      "type": "percent",
+      "value": 15,
+      "min_order": 500000,
+      "max_discount": 200000,
+      "usage_limit": null,
+      "min_points": 300,
+      "expires": "2027-12-31",
+      "active": true,
+      "used": 0
+    }
+  ],
+  "shipping": [
+    {
+      "code": "ghn",
+      "name": "Giao Hàng Nhanh",
+      "fee": 30000,
+      "eta": "2–3 ngày"
+    },
+    {
+      "code": "ghtk",
+      "name": "Giao Hàng Tiết Kiệm",
+      "fee": 22000,
+      "eta": "3–5 ngày"
+    },
+    {
+      "code": "viettel",
+      "name": "Viettel Post",
+      "fee": 25000,
+      "eta": "3–4 ngày"
+    },
+    {
+      "code": "express",
+      "name": "Hỏa tốc nội thành",
+      "fee": 50000,
+      "eta": "Trong 24 giờ"
+    }
+  ],
+  "demoOrders": 45
+}
